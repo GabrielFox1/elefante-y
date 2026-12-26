@@ -1,0 +1,21 @@
+Elefante Y usa estas pecas de outras pessoas:
+Python 3.14 - licenca PSF (python/LICENSE.txt)
+ddgs 9.14.4 - MIT
+primp 2.0.3 - ['MIT License']
+httpx 0.28.1 - ['BSD-3-Clause']
+httpcore 1.0.9 - BSD-3-Clause
+h11 0.16.0 - ['MIT']
+h2 4.4.1 - MIT
+hpack 4.2.0 - MIT
+hyperframe 6.2.1 - MIT
+anyio 4.16.0 - MIT
+idna 3.22 - BSD-3-Clause
+certifi 2026.11.20 - ['MPL-2.0']
+socksio 1.0.0 - ['UNKNOWN']
+fake-useragent 2.2.0 - Apache-2.0
+typing_extensions 4.16.0 - PSF-2.0
+lxml 6.1.3 - ['BSD-3-Clause']
+click 8.5.0 - BSD-3-Clause
+colorama 0.4.6 - ver a pasta dele
+
+Textos de demonstracao: Wikipedia (CC BY-SA 4.0), Projeto Gutenberg (dominio publico) e SciELO (CC BY-NC-SA: nao pode vender). A fonte esta no comeco de cada texto.
