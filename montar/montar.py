@@ -14,12 +14,11 @@ def leva(nome, base):
         if '..' in f.parts or '__pycache__' in f.parts or not (base/f).exists(): continue
         (SP/f).parent.mkdir(parents=True, exist_ok=True); shutil.copy2(base/f, SP/f)
     return f"{d.metadata['Name']} {d.version} - {d.metadata.get('License-Expression') or (d.metadata.get('License') or '').splitlines()[0:1] or 'ver a pasta dele'}"
-import lxml; L = [leva(n, W) for n in ('ddgs', 'primp', 'httpx', 'httpcore', 'h11', 'h2', 'hpack', 'hyperframe', 'anyio', 'idna', 'certifi', 'socksio', 'fake-useragent', 'typing-extensions')]+[leva(n, Path(lxml.__file__).parents[1]) for n in ('lxml', 'click', 'colorama')]
+import lxml; L = [leva(n, W) for n in ('ddgs', 'primp', 'httpx', 'httpcore', 'h11', 'h2', 'hpack', 'hyperframe', 'anyio', 'idna', 'certifi', 'socksio', 'fake-useragent', 'typing-extensions', 'youtube-transcript-api', 'defusedxml', 'requests', 'urllib3', 'charset-normalizer')]+[leva(n, Path(lxml.__file__).parents[1]) for n in ('lxml', 'click', 'colorama')]
 T = S/'ferramentas/telinha'; T.mkdir(parents=True)
 for f in (R/'ferramentas/telinha').glob('*'):
     if f.is_file() and f.suffix in ('.py', '.pyw', '.html', '.ico'): shutil.copy2(f, T)
-Y = S/'ferramentas/elefante-y-1.0'; Y.mkdir()
-for n in ('banco.py', 'codigos.py', 'apertado.py'): shutil.copy2(R/'ferramentas/elefante-y-1.0'/n, Y)
+Y = S/'ferramentas/elefante-y-1.1'; shutil.copytree(R/'ferramentas/elefante-y-1.1', Y, ignore=shutil.ignore_patterns('__pycache__', '*.banco'))
 shutil.copy2(T/'elefante-y.ico', S); (S/'bancos').mkdir(); b = S/'bancos/demonstracao.banco'
 for g in ('Enem - literatura', 'Faculdade - 1o semestre', 'Aeronautica'): subprocess.run([sys.executable, '-X', 'utf8', str(Y/'banco.py'), str(b), 'guardar', str(R/'bancos/acervo'/g), '--galho', g], check=True, capture_output=True)
 if (R/'bancos/ligacoes.json').exists(): shutil.copy2(R/'bancos/ligacoes.json', S/'bancos')
