@@ -1,0 +1,311 @@
+[
+  {
+    "id": "calculadora",
+    "tipo": "pecas",
+    "modulo": "sympy",
+    "nome": "Calculadora completa",
+    "diz": "Equação, sistema, derivada, integral, fração e raiz, com passo a passo. A IA monta a conta e o programa calcula.",
+    "site": "https://www.sympy.org",
+    "licenca": "BSD (grátis)",
+    "arquivos": [
+      {
+        "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+        "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5",
+        "tam": 6299353,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+        "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c",
+        "tam": 536198,
+        "como": "zip",
+        "destino": "."
+      }
+    ],
+    "precisa": "eremita",
+    "so_daqui": true
+  },
+  {
+    "id": "documentos",
+    "tipo": "embutida",
+    "modulo": "documentos",
+    "nome": "Ler documentos",
+    "diz": "Lê o texto de Word, Excel, PowerPoint, LibreOffice, livro .epub, .csv e .rtf. Não lê PDF nem foto.",
+    "site": "https://docs.python.org/pt-br/3/library/zipfile.html",
+    "licenca": "Já vem junto (grátis)",
+    "tam": 0,
+    "arquivos": [],
+    "so_daqui": false
+  },
+  {
+    "id": "audio",
+    "tipo": "pecas",
+    "modulo": "faster_whisper",
+    "nome": "Áudio em texto",
+    "diz": "Escreve o que foi falado num áudio ou vídeo, com o minuto de cada frase. Funciona sem internet, no processador.",
+    "site": "https://github.com/SYSTRAN/faster-whisper",
+    "licenca": "MIT (grátis)",
+    "arquivos": [
+      {
+        "url": "https://files.pythonhosted.org/packages/a7/7a/0fbac30a189599d32a9cb8439b38b95521c091e041c3736d2a0c947c7f10/av-18.1.1-cp311-abi3-win_amd64.whl",
+        "sha256": "2f93f859e0705abe2958889ef08699db44a3ff11964e1bbe2a6beb95a680e248",
+        "tam": 28970805,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/05/99/49ee85903dee060d9f08297b4a342e5e0bcfca2f027a07b4ee0a38ab13f9/faster_whisper-1.2.1-py3-none-any.whl",
+        "sha256": "79a66ad50688c0b794dd501dc340a736992a6342f7f95e5811be60b5224a26a7",
+        "tam": 1118909,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/38/cc/5cc2c606472b5c490c8b8908b74e5cb5b34f6206e1b09ff644ca957283e0/ctranslate2-4.9.5-cp314-cp314-win_amd64.whl",
+        "sha256": "63a8dad7a02731170338c978d9ec622af2260926a3b5e7463caaaf5e91629ea6",
+        "tam": 24706666,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/da/50/bcc038601b4c044f07925ac11dc04e8ad4bbea87db9b4b3a2ac0823c6ddb/onnxruntime-1.32.0-cp314-cp314-win_amd64.whl",
+        "sha256": "2b08ee990d00ab2ee129c5e039f7339963335a4d76f5bd22bfb4f896ae1cec0a",
+        "tam": 17123630,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/f5/a6/6228daf3b34fcc1a168870ccb88caa62eebf29b526970da7ec22ed2571c7/pyyaml-6.0.5-cp314-cp314-win_amd64.whl",
+        "sha256": "141dbb7ddd9207ca020721adc8e4ab8ace1e05303a9c92d0d22f1a40201d30e1",
+        "tam": 158137,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/d1/6c/24f074c9a0efb98e61b20aafe6b2641922d5db24e447d5d6daffd9e17555/tokenizers-0.23.3-cp310-abi3-win_amd64.whl",
+        "sha256": "1f0823bb00c5fdc98e487354d54dd55a03848d61a1a0bf29a68c77f24f3b26c3",
+        "tam": 2872101,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/3f/46/7eaf352186f0255785a32016ea418f1f8a835b660a91c2cf14af70474ed5/huggingface_hub-2.8.0-py3-none-any.whl",
+        "sha256": "e70940e7dda7b2c49d5bfe521d380501322ba9b96c33745318ffd902793c5ad6",
+        "tam": 874943,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl",
+        "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37",
+        "tam": 126163,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/1c/6a/4339ce338aac94277456b0e9fd6dde4c5673fce39980c23c62847777b704/hf_xet-1.8.2-cp38-abi3-win_amd64.whl",
+        "sha256": "314b8ad7f03acfa754cbe42f4e3776da9b5f5e53ee833a5de529ed098cceaaa2",
+        "tam": 4147924,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/89/cf/47238c5b6763fb4467dd13e2b5a2c17b95bf96838280421a8f9818655c9b/httpx2-2.18.2-py3-none-any.whl",
+        "sha256": "fd5a5442460e9ee9ca8c20cb8a804353a6405b53ede0deb63eecc530e357acc9",
+        "tam": 100319,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/83/18/be7c49a7aa79290e42d8458b6d011d6f10f08f5d2f610fe9a35ed973cf60/httpcore2-2.18.2-py3-none-any.whl",
+        "sha256": "cd1679a427a9ae15145b8c5489d38f1a2e3eaf800c6172ad5047c4eb0fececf9",
+        "tam": 87423,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+        "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026",
+        "tam": 134521,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/98/67/9a25620cfe8714d1cbc824dfa137726f51c3f96907d03481d59dc4b9a826/filelock-4.7.0-py3-none-any.whl",
+        "sha256": "4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b",
+        "tam": 250968,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+        "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f",
+        "tam": 221738,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+        "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86",
+        "tam": 37515,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+        "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4",
+        "tam": 70668,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/74/e2/494516771374b43060c1b778b371cba53d576abd3aee1275eecd73896e3b/numpy-2.5.5-cp314-cp314-win_amd64.whl",
+        "sha256": "20145b11776d2f7570cd61351b156a51d3a341822282095baa819d87272bc710",
+        "tam": 12710543,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+        "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2",
+        "tam": 140049,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/42/58/ad17a11e101083565f338e9d21aa31bff4a10a81cbfec25f3dc6153bee11/protobuf-7.37.1-cp310-abi3-win_amd64.whl",
+        "sha256": "95e9203bdda228df098d4edee78602d00d31939189cddebd488e2c3990834cc8",
+        "tam": 473735,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/62/3b/1be88874b4a3ba59026e1eb28bf3a1e9b56641162e86cbfd38baeb3282d9/tqdm-4.70.2-py3-none-any.whl",
+        "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e",
+        "tam": 80326,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+        "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c",
+        "tam": 19017,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+        "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+        "tam": 45571,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+        "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6",
+        "tam": 25335,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://files.pythonhosted.org/packages/e6/7f/bcc7654037a71c703a330be75a85a76b0b548c8d0edbfe092a662d268724/flatbuffers-26.12.11-py3-none-any.whl",
+        "sha256": "d66fbef33012bcb895eed8254f91ced8c3d5ef4ed6019ae3fe96195edd53e6b3",
+        "tam": 30962,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json",
+        "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+        "tam": 2370,
+        "como": "arquivo",
+        "destino": "modelo/config.json"
+      },
+      {
+        "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin",
+        "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+        "tam": 483546902,
+        "como": "arquivo",
+        "destino": "modelo/model.bin"
+      },
+      {
+        "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json",
+        "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+        "tam": 2203239,
+        "como": "arquivo",
+        "destino": "modelo/tokenizer.json"
+      },
+      {
+        "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt",
+        "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+        "tam": 459861,
+        "como": "arquivo",
+        "destino": "modelo/vocabulary.txt"
+      }
+    ],
+    "precisa": "eremita",
+    "so_daqui": true
+  },
+  {
+    "id": "wikioff",
+    "tipo": "pecas",
+    "modulo": "libzim",
+    "nome": "Wikipédia sem internet",
+    "diz": "Os artigos mais importantes da Wikipédia em português, só o começo de cada um. Cópia de outubro de 2026.",
+    "site": "https://download.kiwix.org/zim/wikipedia/",
+    "licenca": "Texto CC BY-SA 4.0; leitor libzim GPL 3 (grátis)",
+    "arquivos": [
+      {
+        "url": "https://files.pythonhosted.org/packages/62/80/de104dc819d7bb3aa33c896e8bbac624ad2dfc60e44eabf63621e8e11beb/libzim-4.1.0-cp311-abi3-win_amd64.whl",
+        "sha256": "dca423764a70bfe9420f0f5f4697ed6d9f2615f63b7bd37a75c0e616522d988e",
+        "tam": 16065476,
+        "como": "zip",
+        "destino": "."
+      },
+      {
+        "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_pt_top_mini_2026-10.zim",
+        "sha256": "63fef8a1584c5729580ea13e1c3ae7f6b2f7cbb8421fe3fa80f0e9e9f9cb855c",
+        "tam": 152962448,
+        "como": "arquivo",
+        "destino": "zim/wikipedia_pt_top_mini_2026-10.zim"
+      }
+    ],
+    "precisa": "eremita",
+    "so_daqui": true
+  },
+  {
+    "id": "enem",
+    "nome": "Questões do ENEM",
+    "diz": "Provas de 2022 a 2024 com o gabarito oficial, para a aba Estudar. Sem as questões que dependem de figura.",
+    "site": "https://huggingface.co/datasets/maritaca-ai/enem",
+    "licenca": "Apache 2.0; questões do INEP (CC BY-ND)",
+    "tipo": "pecas",
+    "modulo": "enem",
+    "so_daqui": true,
+    "precisa": "eremita",
+    "arquivos": [
+      {
+        "url": "https://huggingface.co/datasets/maritaca-ai/enem/resolve/b2a7257356b0f56b740d57f23f8a575542ff6c0c/2022.jsonl",
+        "sha256": "ed53b9262a8a77e422d73d9fdc84500ab9c6aa8491fbed23e78900854c882e44",
+        "tam": 269158,
+        "como": "arquivo",
+        "destino": "2022.jsonl"
+      },
+      {
+        "url": "https://huggingface.co/datasets/maritaca-ai/enem/resolve/b2a7257356b0f56b740d57f23f8a575542ff6c0c/2023.jsonl",
+        "sha256": "69a585bac0c671dffc3b2052d4b1a583942dd991bb53d4fb5835aaaece8100d1",
+        "tam": 227470,
+        "como": "arquivo",
+        "destino": "2023.jsonl"
+      },
+      {
+        "url": "https://huggingface.co/datasets/maritaca-ai/enem/resolve/b2a7257356b0f56b740d57f23f8a575542ff6c0c/2024.jsonl",
+        "sha256": "1c546297ebfffac0780a98b92bd9aeba01b84f3c15ad93d666fe90dc560dbfb3",
+        "tam": 242878,
+        "como": "arquivo",
+        "destino": "2024.jsonl"
+      }
+    ]
+  }
+]

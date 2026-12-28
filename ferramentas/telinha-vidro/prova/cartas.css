@@ -1,0 +1,29 @@
+/* DESENHOS DAS FERRAMENTAS em vetor. Tudo sai de --ac (a cor escolhida) e do tema */
+.figf{--clara:color-mix(in srgb,var(--ac) 62%,#fff);--funda:color-mix(in srgb,var(--ac) 88%,#001a4d);--vidro:#ffffffd9;--beira:color-mix(in srgb,var(--ac) 34%,#fff);--fraco:color-mix(in srgb,var(--ac) 42%,#fff);
+grid-row:1/3;width:76px;aspect-ratio:1;border-radius:18px;overflow:hidden;background:radial-gradient(circle at 30% 18%,color-mix(in srgb,var(--ac) 9%,#fff),color-mix(in srgb,var(--ac) 22%,#fff))}
+@media(prefers-color-scheme:dark){.figf{--clara:color-mix(in srgb,var(--ac) 82%,#fff);--funda:color-mix(in srgb,var(--ac) 62%,#000);--vidro:color-mix(in srgb,var(--ac) 24%,#f4f7ff);--beira:color-mix(in srgb,var(--ac) 40%,#fff);--fraco:color-mix(in srgb,var(--ac) 72%,#33384a);
+background:radial-gradient(circle at 30% 18%,color-mix(in srgb,var(--ac) 30%,#15161a),color-mix(in srgb,var(--ac) 9%,#0d0e11))}}
+.figf svg{display:block;width:100%;height:100%;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.figf .cf-g1{stop-color:var(--clara)}.figf .cf-g2{stop-color:var(--funda)}
+.figf .cf-cor{fill:var(--grad)}.figf .cf-vidro{fill:var(--vidro);stroke:var(--beira);stroke-width:1.5}
+.figf .cf-l{stroke:var(--fraco);stroke-width:4}.figf .cf-forte{stroke:var(--funda)}.figf .cf-borda{stroke:var(--beira);stroke-width:1.5}
+.figf .cf-claro{stroke:#fff;stroke-width:4}.figf .cf-fio{stroke-width:3}.figf .cf-miolo{fill:#fff}.figf .cf-cheio{fill:var(--grad)}
+.figf .cf-y{fill:none;stroke:#fff;stroke-width:30}
+.figf .cf-cabo{stroke:var(--funda);stroke-width:8}.figf .cf-lente{fill:var(--grad);stroke:var(--clara);stroke-width:4}.figf .cf-certo{stroke:#fff;stroke-width:5}
+.figf .cf-vaga{stroke:var(--ac);stroke-width:2.5;stroke-dasharray:5 5.2}.figf .cf-mais{stroke:var(--ac)}
+.figf .cf-fio{stroke:color-mix(in srgb,var(--ac) 60%,#8a93a8)}
+/* o cartao que falta instalar fica apagado, como antes */
+.fcard.falta .figf{opacity:.5}
+/* movimento curto, so com o mouse ou o teclado em cima */
+.figf :is(.cf-frente,.cf-tras,.cf-livro){transform-box:view-box;transform-origin:48px 48px;transition:transform .32s cubic-bezier(.2,.9,.3,1.25)}
+.fcard:is(:hover,:focus-visible) .cf-frente{transform:translate(-2px,-2px) scale(1.04)}
+.fcard:is(:hover,:focus-visible) .cf-tras{transform:translate(3px,-1px) rotate(3deg)}
+.fcard:is(:hover,:focus-visible) .figf-arquivo .cf-frente{transform:translateY(4px)}
+.fcard:is(:hover,:focus-visible) .figf-mapa .cf-frente{transform:scale(1.12)}
+.fcard:is(:hover,:focus-visible) .figf-mapa .cf-tras{transform:none}
+.fcard:is(:hover,:focus-visible) .figf-biblioteca .cf-livro{transform:translate(9px,-4px) rotate(9deg)}
+.fcard:is(:hover,:focus-visible) .figf-fundo .cf-frente{transform:translate(-5px,-6px)}
+.fcard:is(:hover,:focus-visible) .figf-fundo .cf-tras{transform:none}
+.fcard:is(:hover,:focus-visible) .figf-adicionar .cf-frente{transform:scale(1.06)}
+@media(prefers-reduced-motion:reduce){.figf :is(.cf-frente,.cf-tras,.cf-livro){transition:none;transform:none!important}}
+@media(forced-colors:active){.figf{forced-color-adjust:none}}

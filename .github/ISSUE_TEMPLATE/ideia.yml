@@ -1,0 +1,11 @@
+name: Tive uma ideia
+description: Uma melhoria ou uma ferramenta nova. Não precisa saber programar.
+labels: [ideia]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: A ideia
+      description: O que seria bom ter e em que isso ajudaria?
+    validations:
+      required: true

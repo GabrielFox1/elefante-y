@@ -1,0 +1,440 @@
+[
+{
+"q": "quanto é 150 dividido por 5",
+"quer": {
+"desenho": "divisao",
+"conta": "150/5"
+}
+},
+{
+"q": "como divide 84 por 4",
+"quer": {
+"desenho": "divisao",
+"conta": "84/4"
+}
+},
+{
+"q": "tenho 150 reais pra dividir em 5 pessoas quanto da pra cada",
+"quer": {
+"desenho": "divisao",
+"conta": "150/5"
+}
+},
+{
+"q": "nao sei fazer 96 ÷ 8",
+"quer": {
+"desenho": "divisao",
+"conta": "96/8"
+}
+},
+{
+"q": "reparte 60 balas pra 8 crianças",
+"quer": {
+"desenho": "divisao",
+"conta": "60/8"
+}
+},
+{
+"q": "1236 dividido por 12 como faz",
+"quer": {
+"desenho": "conta",
+"conta": "1236/12"
+}
+},
+{
+"q": "a pizza deu 96 reais e somos 4, quanto fica pra cada um",
+"quer": {
+"desenho": "divisao",
+"conta": "96/4"
+}
+},
+{
+"q": "quanto é 347 + 85",
+"quer": {
+"desenho": "conta",
+"conta": "347+85"
+}
+},
+{
+"q": "como faz 1002 menos 37",
+"quer": {
+"desenho": "conta",
+"conta": "1002-37"
+}
+},
+{
+"q": "47 vezes 36",
+"quer": {
+"desenho": "conta",
+"conta": "47x36"
+}
+},
+{
+"q": "me ensina a armar a conta 256 x 4",
+"quer": {
+"desenho": "conta",
+"conta": "256x4"
+}
+},
+{
+"q": "arma a conta de dividir 150 por 5",
+"quer": {
+"desenho": "conta",
+"conta": "150/5"
+}
+},
+{
+"q": "ganhei 1250 e gastei 480 quanto sobrou",
+"quer": {
+"desenho": "conta",
+"conta": "1250-480"
+}
+},
+{
+"q": "o que é 3/4",
+"quer": {
+"desenho": "fracao",
+"conta": "3/4"
+}
+},
+{
+"q": "o que significa 2/5",
+"quer": {
+"desenho": "fracao",
+"conta": "2/5"
+}
+},
+{
+"q": "qual é maior 1/2 ou 1/3",
+"quer": {
+"desenho": "fracao",
+"conta": "1/2 e 1/3"
+}
+},
+{
+"q": "nao entendo fração tipo 5/8",
+"quer": {
+"desenho": "fracao",
+"conta": "5/8"
+}
+},
+{
+"q": "2/4 é igual a 1/2?",
+"quer": {
+"desenho": "fracao",
+"conta": "2/4 e 1/2"
+}
+},
+{
+"q": "o que é tres quartos",
+"quer": {
+"desenho": "fracao",
+"conta": "3/4"
+}
+},
+{
+"q": "quanto é 15% de 80",
+"quer": {
+"desenho": "porcentagem",
+"conta": "15% de 80"
+}
+},
+{
+"q": "20 por cento de 250",
+"quer": {
+"desenho": "porcentagem",
+"conta": "20% de 250"
+}
+},
+{
+"q": "como calcula 30% de 90 reais",
+"quer": {
+"desenho": "porcentagem",
+"conta": "30% de 90"
+}
+},
+{
+"q": "o que é 25%",
+"quer": {
+"desenho": "porcentagem",
+"conta": "25% de 100"
+}
+},
+{
+"q": "desconto de 10% em 120 reais",
+"quer": {
+"desenho": "porcentagem",
+"conta": "10% de 120"
+}
+},
+{
+"q": "a blusa custa 60 e ta com 20% off, quanto é o desconto",
+"quer": {
+"desenho": "porcentagem",
+"conta": "20% de 60"
+}
+},
+{
+"q": "resolve 2x+3=11",
+"quer": {
+"desenho": "equacao",
+"conta": "2x+3=11"
+}
+},
+{
+"q": "como acho o x em 3x - 5 = 10",
+"quer": {
+"desenho": "equacao",
+"conta": "3x-5=10"
+}
+},
+{
+"q": "5x+1=2x+97",
+"quer": {
+"desenho": "equacao",
+"conta": "5x+1=2x+97"
+}
+},
+{
+"q": "x + 7 = 12 quanto é x",
+"quer": {
+"desenho": "equacao",
+"conta": "x+7=12"
+}
+},
+{
+"q": "o dobro de um número mais 3 dá 11, que número é",
+"quer": {
+"desenho": "equacao",
+"conta": "2x+3=11"
+}
+},
+{
+"q": "4x = 20",
+"quer": {
+"desenho": "equacao",
+"conta": "4x=20"
+}
+},
+{
+"q": "o que é a função f(x) = 2x + 5",
+"quer": {
+"desenho": "funcao",
+"conta": "2x+5"
+}
+},
+{
+"q": "como é o gráfico de y = 3x - 2",
+"quer": {
+"desenho": "funcao",
+"conta": "3x-2"
+}
+},
+{
+"q": "desenha a reta y=-2x+20",
+"quer": {
+"desenho": "funcao",
+"conta": "-2x+20"
+}
+},
+{
+"q": "taxi cobra 5 reais fixo e 2 por km, como fica a função",
+"quer": {
+"desenho": "funcao",
+"conta": "2x+5"
+}
+},
+{
+"q": "função y = x",
+"quer": {
+"desenho": "funcao",
+"conta": "x"
+}
+},
+{
+"q": "qual a capital da França",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "como faço uma boa redação",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "oi tudo bem",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "o que é fotossíntese",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "quanto tempo falta pro enem",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "raiz quadrada de 144",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "x² - 4 = 0",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "qual a área de um quadrado de lado 5",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "me conta uma piada",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "em 1500 chegaram quantas caravelas no brasil",
+"quer": {
+"desenho": "nenhum"
+}
+},
+{
+"q": "qnt é 72 dividido por 6",
+"quer": {
+"desenho": "divisao",
+"conta": "72/6"
+},
+"novo": true
+},
+{
+"q": "comprei 3 camisas por 135 reais, quanto custou cada uma",
+"quer": {
+"desenho": "divisao",
+"conta": "135/3"
+},
+"novo": true
+},
+{
+"q": "divide 2000 por 8 pra mim",
+"quer": {
+"desenho": "divisao",
+"conta": "2000/8"
+},
+"novo": true
+},
+{
+"q": "quanto é 58 mais 367",
+"quer": {
+"desenho": "conta",
+"conta": "58+367"
+},
+"novo": true
+},
+{
+"q": "faz 125 x 12 passo a passo",
+"quer": {
+"desenho": "conta",
+"conta": "125x12"
+},
+"novo": true
+},
+{
+"q": "tinha 900 e paguei 265 de conta, quanto ficou",
+"quer": {
+"desenho": "conta",
+"conta": "900-265"
+},
+"novo": true
+},
+{
+"q": "me explica 7/10",
+"quer": {
+"desenho": "fracao",
+"conta": "7/10"
+},
+"novo": true
+},
+{
+"q": "3/5 é maior que 2/3?",
+"quer": {
+"desenho": "fracao",
+"conta": "3/5 e 2/3"
+},
+"novo": true
+},
+{
+"q": "quanto é 12% de 350",
+"quer": {
+"desenho": "porcentagem",
+"conta": "12% de 350"
+},
+"novo": true
+},
+{
+"q": "a geladeira custa 2400 e tem 15% de desconto, quanto é o desconto",
+"quer": {
+"desenho": "porcentagem",
+"conta": "15% de 2400"
+},
+"novo": true
+},
+{
+"q": "7x - 4 = 24 como resolve",
+"quer": {
+"desenho": "equacao",
+"conta": "7x-4=24"
+},
+"novo": true
+},
+{
+"q": "3x + 8 = x + 20",
+"quer": {
+"desenho": "equacao",
+"conta": "3x+8=x+20"
+},
+"novo": true
+},
+{
+"q": "mostra o grafico de y = 4x + 1",
+"quer": {
+"desenho": "funcao",
+"conta": "4x+1"
+},
+"novo": true
+},
+{
+"q": "f(x) = -x + 9 o que significa",
+"quer": {
+"desenho": "funcao",
+"conta": "-x+9"
+},
+"novo": true
+},
+{
+"q": "quem descobriu o brasil",
+"quer": {
+"desenho": "nenhum"
+},
+"novo": true
+},
+{
+"q": "quanto é 2 elevado a 10",
+"quer": {
+"desenho": "nenhum"
+},
+"novo": true
+}
+]

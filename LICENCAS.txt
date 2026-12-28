@@ -1,26 +1,44 @@
-Elefante Y usa estas pecas de outras pessoas:
-Python 3.14 - licenca PSF (python/LICENSE.txt)
-ddgs 9.14.4 - MIT
-primp 2.0.3 - ['MIT License']
-httpx 0.28.1 - ['BSD-3-Clause']
-httpcore 1.0.9 - BSD-3-Clause
-h11 0.16.0 - ['MIT']
-h2 4.4.1 - MIT
-hpack 4.2.0 - MIT
-hyperframe 6.2.1 - MIT
-anyio 4.16.0 - MIT
-idna 3.22 - BSD-3-Clause
-certifi 2026.11.20 - ['MPL-2.0']
-socksio 1.0.0 - ['UNKNOWN']
-fake-useragent 2.2.0 - Apache-2.0
-typing_extensions 4.16.0 - PSF-2.0
-youtube-transcript-api 1.2.4 - ['MIT']
-defusedxml 0.7.1 - ['PSFL']
-requests 2.34.2 - ['Apache-2.0']
-urllib3 2.8.1 - MIT
-charset-normalizer 3.5.3 - ['MIT']
-lxml 6.1.3 - ['BSD-3-Clause']
-click 8.5.0 - BSD-3-Clause
-colorama 0.4.6 - ver a pasta dele
+CRÉDITOS DE ELEFANTE Y E O ANACORETA
+Projeto idealizado e dirigido por GabrielFox1. https://github.com/GabrielFox1/elefante-y
+Licença do projeto: GPL 3 ou posterior (arquivo LICENSE).
 
-Textos de demonstracao: Wikipedia (CC BY-SA 4.0), Projeto Gutenberg (dominio publico) e SciELO (CC BY-NC-SA: nao pode vender). A fonte esta no comeco de cada texto.
+PEÇAS DE OUTRAS PESSOAS QUE VÊM JUNTO
+Cada uma continua com a licença dela. O texto completo vai na pasta de cada peça.
+
+- Python 3.14: PSF-2.0. https://www.python.org (python/LICENSE.txt)
+  Dentro dele: OpenSSL (Apache-2.0), SQLite (domínio público), libffi (MIT), zlib (Zlib) e o vcruntime da Microsoft.
+
+Pesquisa na internet (python/Lib/site-packages):
+- ddgs 9.14.4: MIT. https://pypi.org/project/ddgs/
+- primp 2.0.3: MIT License. https://pypi.org/project/primp/
+- httpx 0.28.1: BSD-3-Clause. https://pypi.org/project/httpx/
+- httpcore 1.0.9: BSD-3-Clause. https://pypi.org/project/httpcore/
+- h11 0.16.0: MIT. https://pypi.org/project/h11/
+- h2 4.4.1: MIT. https://pypi.org/project/h2/
+- hpack 4.2.0: MIT. https://pypi.org/project/hpack/
+- hyperframe 6.2.1: MIT. https://pypi.org/project/hyperframe/
+- anyio 4.16.0: MIT. https://pypi.org/project/anyio/
+- idna 3.22: BSD-3-Clause. https://pypi.org/project/idna/
+- certifi 2026.11.20: MPL-2.0. https://pypi.org/project/certifi/
+- socksio 1.0.0: MIT License. https://pypi.org/project/socksio/
+- fake-useragent 2.2.0: Apache-2.0. https://pypi.org/project/fake-useragent/
+- typing_extensions 4.16.0: PSF-2.0. https://pypi.org/project/typing_extensions/
+- youtube-transcript-api 1.2.4: MIT. https://pypi.org/project/youtube-transcript-api/
+- defusedxml 0.7.1: PSFL. https://pypi.org/project/defusedxml/
+- requests 2.34.2: Apache-2.0. https://pypi.org/project/requests/
+- urllib3 2.8.1: MIT. https://pypi.org/project/urllib3/
+- charset-normalizer 3.5.3: MIT. https://pypi.org/project/charset-normalizer/
+- lxml 6.1.3: BSD-3-Clause. https://pypi.org/project/lxml/
+- click 8.5.0: BSD-3-Clause. https://pypi.org/project/click/
+- colorama 0.4.6: BSD License. https://pypi.org/project/colorama/
+  O primp junta mais de 200 peças menores, listadas na pasta dele, em "sboms".
+
+Leitor de PDF:
+- pypdf 7.2.0: BSD-3-Clause. https://pypi.org/project/pypdf/
+
+Textos de exemplo:
+- Wikipédia: CC BY-SA 4.0. O endereço está no começo de cada texto.
+- Projeto Gutenberg: livros de Machado de Assis, em domínio público.
+
+BAIXADO DEPOIS, DO SITE OFICIAL, SÓ SE VOCÊ QUISER
+O Ollama, as IAs e as ferramentas da aba Ferramentas não vêm no pacote. O site e a licença aparecem ao lado de cada uma.

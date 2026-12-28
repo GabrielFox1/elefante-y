@@ -1,0 +1,4 @@
+/* 9d. TRES DOWNLOADS: o que muda em cada um (o resto e modos.js) */
+[data-modo=eremita] .barra nav{display:none}[data-modo=eremita] .barra h1{position:static;opacity:1;width:auto;height:auto;font-size:13.5px;font-weight:600;grid-column:2;justify-self:center}[data-modo=eremita] #nv2{grid-column:3}
+[data-modo=guardador] .barra nav{grid-column:2}#apb{justify-self:end;grid-column:3}
+#app{position:fixed;inset:56px 10px auto auto;margin:0;width:min(320px,calc(100vw - 20px));border:0;border-radius:18px;padding:12px;color:var(--t);--g:var(--gm);background:var(--me);box-shadow:0 10px 44px var(--so),0 0 0 .5px var(--l)}#app h3{padding:2px 4px 8px}

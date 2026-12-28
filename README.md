@@ -1,42 +1,90 @@
+<p align="center"><img src="imagens/marca.svg" width="150" alt="Um elefante em forma de Y"></p>
+
 # Elefante Y
-Começou com uma pergunta boba: e se "elefante" virasse só "Y"? Virou um banco que guarda muito texto em pouco espaço, devolve tudo igual e deixa uma IA consultar.
 
-São duas partes. **Baixe só a que você quer**, na página de [versões](../../releases).
+**A sua IA, os seus textos, o seu computador. Sem mensalidade.**
 
-| | O que é | Para quem | Precisa de |
-|---|---|---|---|
-| **1. O guardador** (`1-guardador`) | Guarda textos e PDFs bem apertados e acha o trecho certo. Sem tela e sem IA. | quem quer usar no próprio projeto | Python 3.14 |
-| **2. O programa completo** (`2-programa-completo`) | O guardador com tela, mapa e conversa com uma IA do seu PC. | qualquer pessoa, no Windows | nada para guardar e procurar; o [Ollama](https://ollama.com) para conversar |
+> **Versão nova, ainda em teste (1.2).** Funciona, mas pode ter defeito. Guarde uma cópia do que for importante.
 
-## Como o guardador funciona
-1. **Lê o texto** e vê quais palavras mais se repetem.
-2. **Troca por códigos curtos.** É a ideia do "elefante vira Y". O dicionário fica guardado junto.
-3. **Aperta tudo** em blocos.
-4. **Cria uma busca pequena**, que acha a palavra e o trecho.
-5. **Quando você abre um texto**, só ele é desapertado, e volta idêntico, letra por letra.
+## Para que serve
+Muita gente paga todo mês por uma IA só para pesquisar, resumir e tirar dúvida. Aqui você faz isso **de graça, no seu próprio PC com Windows**, e ainda guarda tudo num lugar só.
 
-Nos 262 textos do primeiro teste, 6.483 KB viraram 1.782 KB, já com a busca: 3,6 vezes menor. Com outros textos o número muda.
-**Não é criptografia:** não tem senha. Quem tem o arquivo e o programa consegue ler.
+| O problema | O que ele faz |
+|---|---|
+| "Pago IA todo mês" | Roda uma IA grátis no seu computador, sem conta e sem mensalidade |
+| "Acabou o meu limite de perguntas" | Não tem limite de perguntas: quem trabalha é o seu PC |
+| "Tenho mil PDFs e não acho nada" | Guarda os textos em menos espaço e acha o trecho, mesmo com letra errada |
+| "A IA inventa e eu não sei de onde tirou" | Mostra a fonte quando usa os seus textos ou a internet, para você conferir |
+| "Não quero mandar os meus textos para uma empresa" | Com a IA do seu PC, os textos ficam nele |
+| "Fico sem internet" | Depois de instalado, conversa e procura nos seus textos sem internet |
+| "Tenho um PDF enorme e uma pergunta só" | Você põe o arquivo na conversa (PDF, Word, Excel, slides, código) e pergunta |
+| "Peço um plano e ela só dá conselho" | Entrega o plano pronto, numa tabela, com os dias que você tem |
+| "Não entendo matemática" | Desenha a conta: você clica e vê repartir, somar e equilibrar |
 
-```
-py -3.14 banco.py meu.banco guardar  pasta-com-textos
-py -3.14 banco.py meu.banco buscar   palavras
-py -3.14 banco.py meu.banco abrir    D1
-```
+![A conta desenhada: repartir 150 em 5 e uma balança para equação](imagens/desenho.png)
 
-## O que o programa completo faz
-- **Perguntar:** a IA responde com os seus textos e mostra de onde tirou. Entende imagem e legenda de vídeo do YouTube. Se você ligar, pesquisa na internet, em artigos e em livros.
-- **Três modos:** Rápida, Completa (ela tenta achar os próprios erros) e Super trabalho (vários agentes e um relatório).
-- **Sites:** você escolhe em quais confia e quais ela nunca abre.
-- **Procurar**, **Mapa** e **Adicionar** (texto e PDF).
+**Sendo sincero:** a IA que roda no seu PC é menor que as pagas e erra mais em pedido difícil. Para estudar e para o dia a dia, ela já ajuda. Se precisar de uma mais forte, dá para ligar uma IA da internet aqui dentro, com a sua chave.
 
-### Instalar
-Baixe **Instalar-Elefante-Y.exe** e abra. O Windows pode avisar que não conhece o programa, porque ele não tem assinatura paga. Se você confia em quem te mandou, clique em "Mais informações" e "Executar assim mesmo". Não pede senha de administrador. Ao atualizar, seus textos ficam.
-Para conversar, instale o Ollama e baixe um modelo. Nos nossos testes, o `gemma4:e4b-it-qat` (6,1 GB) foi o melhor numa placa de 6 GB.
+**O seu PC não aguenta uma IA?** Ligue uma da internet. Groq, Google Gemini e OpenRouter têm plano grátis, com limite de uso. Nesse caso a pergunta e os trechos saem do seu PC. [O que é uma chave de API e como pegar a sua](CHAVE-DE-API.md).
 
-## Cuidados
-- **A IA erra**, mesmo revisando. Confira na fonte.
-- Os textos ficam no seu PC. Com a Internet ligada, o que é pesquisado vai para os buscadores.
-- Peças de outras pessoas e textos de demonstração: veja `LICENCAS.txt`.
+## Várias ferramentas num lugar só, de graça
+A graça do Elefante Y é juntar ferramentas boas que já existem, mas que costumam ser difíceis de achar e instalar. Aqui é um clique: ler letras de uma foto, transformar áudio em texto, fazer contas passo a passo, abrir Word e planilha, consultar a Wikipédia sem internet, procurar PDFs. Cada uma vem do site oficial, com o crédito e a licença de quem fez.
 
-O autor teve as ideias e testou; o código foi escrito com ajuda de IA. Versão de teste.
+## Monte do seu jeito
+**Pacotes de uso** mudam o jeito da IA, como peças de quebra-cabeça. No **Estudante**, ela vira professora: explica por partes e confere se você entendeu, com aulas curtas, desenho e plano no calendário. Também há Matemática, ENEM, Redação, Pequeno negócio e Programação. Dá para [criar o seu](PACOTES.md) sem programar e usar os da comunidade. Quem programa pode publicar uma [ferramenta](FERRAMENTAS.md).
+
+## Baixe
+É um arquivo só: **[Instalar-Elefante-Y.exe](https://github.com/GabrielFox1/elefante-y/releases/latest/download/Instalar-Elefante-Y.exe)**.
+
+O instalador olha o seu PC, diz qual IA combina com ele e deixa você escolher:
+
+| Parte | O que é | Precisa de IA? |
+|---|---|---|
+| **[Elefante Y](paginas/1-elefante-y.md)** | O programa: guarda textos e PDFs em menos espaço, acha o trecho certo e devolve igual | Não |
+| **[O Anacoreta](paginas/2-o-anacoreta.md)** | A parte que conversa e pesquisa dentro dele: internet, artigos, fotos, documentos longos e os seus próprios textos | Sim, ele instala para você |
+
+**Não quer a IA agora?** Desmarque O Anacoreta. Depois é só ligar na aba **Ferramentas**, com um clique e sem baixar o programa de novo.
+
+**Quer mais?** Dentro do programa há [outras ferramentas para baixar quando quiser](paginas/1-elefante-y.md#mais-ferramentas-se-você-quiser): leitor de letras em foto, calculadora, áudio em texto, Wikipédia sem internet e questões do ENEM.
+
+![Tela do programa](imagens/tela.png)
+
+## De onde veio
+Começou com uma pergunta: e se a palavra "elefante" virasse só "Y"? Virou um banco que guarda muito texto em pouco espaço. 
+**Anacoreta** é quem vive sozinho, longe do mundo, com os seus livros. O nosso é um velhinho que vaga por uma biblioteca sem fim, com uma lanterna na mão. Você pergunta, e ele some entre as estantes até achar.
+
+## Bom saber
+- **Alguns modelos erram mais que outros.** Os pequenos erram mais fácil; os grandes, menos. O programa mostra de onde a informação saiu, para você conferir o que for importante.
+- **Os seus textos ficam no seu PC.** Se você ligar a Internet, a pergunta vai para os buscadores. Se você usar uma IA da internet com a sua chave, a pergunta e os trechos vão para essa empresa.
+- **O Elefante Y encolhe, mas não põe senha.** Quem tiver o arquivo consegue ler.
+- **Cuidado com arquivo de desconhecido.** Alguém pode esconder ali uma ordem para enganar a IA. O programa tira o que reconhece e avisa, mas nenhuma proteção pega tudo. Nunca ligue, pague ou passe senha só porque a IA repetiu.
+- **Não é médico, advogado nem serviço de emergência.** Se você escrever que está em perigo, ele mostra os telefones certos, mas pode não perceber. Em emergência, ligue 192 ou 190. Para conversar, CVV: 188.
+
+## Ajude a melhorar
+Este projeto é aberto para todo mundo se ajudar. Pegue, mexa, melhore, crie ferramentas novas e devolva para os outros.
+
+- **Usou?** Conte o que achou em [Issues](https://github.com/GabrielFox1/elefante-y/issues), de bom e de ruim. **Precisamos do seu retorno antes de cada versão nova**, para consertar primeiro o que atrapalha mais.
+- **Achou um defeito?** Diga o que você fez, o que esperava e o que aconteceu.
+- **Testou em outro PC ou placa de vídeo?** Conte se rodou bem. Ajuda quem tem um igual.
+- **Teve uma ideia?** Escreva também. É das ideias de quem usa que saem as próximas versões.
+- **Sabe programar?** Melhore uma ferramenta ou crie uma nova e mande um "pull request", que é o pedido para juntar a sua mudança. Quem ajudar recebe o crédito. Leia antes o [guia para ajudar](CONTRIBUTING.md), que é curto.
+
+### Linux e Mac
+Hoje funciona só no **Windows**. Queremos levar para Linux e Mac, ainda sem data. Se você usa um deles e quer ajudar, é muito bem-vindo.
+
+### Baixe do lugar certo
+As versões do autor ficam só na página de [versões deste repositório](https://github.com/GabrielFox1/elefante-y/releases). Cópias mudadas por outras pessoas são permitidas pela licença, mas não foram conferidas aqui.
+
+## Apoie
+O programa é grátis e vai continuar grátis. **O canal de doação ainda está sendo preparado** e vai aparecer aqui. Por enquanto, o melhor apoio é usar, contar o que achou e mostrar para alguém.
+
+## Usar com outra IA
+Claude Code, Codex, Gemini CLI e parecidas podem usar o Elefante Y como memória, sem abrir a tela. O texto pronto para colar está em [como-usar](como-usar/3-IA-sem-o-painel.md) e no próprio programa, em **Como usar e atualizar**.
+
+## Licença
+Livre, da família da licença do Linux: **GPL 3 ou posterior**. Pode usar, mudar e distribuir, mantendo o código aberto e o crédito a [GabrielFox1](https://github.com/GabrielFox1). Para usar com o código fechado, é preciso uma **licença comercial, paga**, combinada por escrito com o autor. Veja [Créditos e permissões](CREDITOS-E-PERMISSOES.md).
+
+## Autor
+Projeto idealizado e dirigido por **[GabrielFox1](https://github.com/GabrielFox1)**.
+
+**Idealização · Direção de produto · Design · Controle de qualidade**

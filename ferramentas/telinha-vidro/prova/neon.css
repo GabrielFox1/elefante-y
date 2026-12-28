@@ -1,0 +1,29 @@
+/* 9c. NEON ARCO-IRIS do tamanho da resposta. A primeira cor e igual a ultima: a volta nao tem emenda */
+@property --anda{syntax:"<length>";inherits:true;initial-value:0px}
+:root{--arco:linear-gradient(90deg,#b00a31,#963a00,#6b4d00,#126024,#005a6e,#174fc4,#7224c6,#a00d7c,#b00a31);--luz:linear-gradient(90deg,#ff2d55,#ff8a00,#ffd000,#22dd66,#00c8f0,#3d7dff,#a04dff,#ff3fc4,#ff2d55);--tri:#c6c6ce}
+@media(prefers-color-scheme:dark){:root{--arco:linear-gradient(90deg,#ff6b85,#ffa14d,#ffe04d,#5cff94,#45e6ff,#7fa9ff,#c08dff,#ff79d9,#ff6b85);--tri:#505057}
+/* letreiro de verdade: miolo quase branco e a cor em volta */
+[data-nv="2"]{--arco:linear-gradient(90deg,#ffb3c0,#ffd0a3,#fff0a8,#b0ffcc,#a8f3ff,#c4d7ff,#e0c8ff,#ffbeec,#ffb3c0)}}
+.ctl input{-webkit-appearance:none;appearance:none;height:22px;background:none;cursor:pointer;--f0:calc(8px + (100% - 16px)*var(--q,0))}
+.ctl input::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--ac) var(--f0),var(--tri) var(--f0))}
+.ctl input::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;margin-top:-5px;border-radius:50%;background:var(--ac)}
+.ctl i{display:none}
+@media not (forced-colors:active){
+[data-nv="1"]{--vel:9s;--bri:.4;--bor:5px}[data-nv="2"]{--vel:3.5s;--bri:.85;--bor:6px}@media(prefers-color-scheme:dark){[data-nv="2"]{--bri:1}}
+:is([data-nv="1"],[data-nv="2"]) .ctl i{display:block;position:absolute;z-index:-1;left:0;top:6px;height:10px;width:calc(8px + (100% - 16px)*var(--q));border-radius:5px;background:var(--luz) var(--anda) 0/200px 100%;filter:blur(var(--bor));opacity:var(--bri)}
+:is([data-nv="1"],[data-nv="2"]) .ctl{animation:corre2 var(--vel) linear infinite}
+:is([data-nv="1"],[data-nv="2"]) .ctl input::-webkit-slider-runnable-track{background:linear-gradient(90deg,transparent var(--f0),var(--tri) var(--f0)) 0 0/100% 100%,var(--luz) var(--anda) 0/200px 100%}
+:is([data-nv="1"],[data-nv="2"]) .ctl input::-webkit-slider-thumb{background:#fff;box-shadow:0 0 0 1px #0003,0 0 8px #fffc}
+@supports ((-webkit-background-clip:text) or (background-clip:text)) and (content:"a"/"b"){
+:is([data-nv="1"],[data-nv="2"]) .arco[data-t]{display:inline-block;position:relative;isolation:isolate;color:transparent;font-weight:600;white-space:nowrap}
+:is([data-nv="1"],[data-nv="2"]) .arco[data-t]::before,:is([data-nv="1"],[data-nv="2"]) .arco[data-t]::after{content:attr(data-t)/"";position:absolute;inset:0;color:transparent;background:var(--arco) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;animation:corre var(--vel) linear infinite}
+:is([data-nv="1"],[data-nv="2"]) .arco[data-t]::before{background-image:var(--luz);filter:blur(var(--bor));opacity:var(--bri);z-index:-1}
+}
+/* embaixo do campo: mais discreto, e so 12 quadros por segundo, porque fica aceso o tempo todo */
+#est .arco[data-t]{--bri:.45;--bor:4px}#est .arco[data-t]::before,#est .arco[data-t]::after{animation:corre 8s steps(96) infinite!important}
+[data-liga] :is(#nlt,#est .arco){animation:letreiro 1.5s linear}[data-liga] .ctl{animation:letreiro 1.5s linear,corre2 var(--vel) linear infinite}
+}
+@keyframes corre{to{background-position:200% 0}}
+@keyframes corre2{to{--anda:200px}}
+@keyframes letreiro{0%,8%{opacity:.3}10%,34%{opacity:1}36%,44%{opacity:.35}46%,70%{opacity:1}72%,78%{opacity:.5}80%,to{opacity:1}}
+@media(prefers-reduced-motion:reduce){#est .arco[data-t]::before,#est .arco[data-t]::after{animation:none!important}}

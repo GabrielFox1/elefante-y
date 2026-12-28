@@ -1,0 +1,17 @@
+/* oficial e não oficial */
+.selo{display:inline-block;margin-left:8px;padding:1px 9px;border-radius:9px;font-size:12px;font-weight:500;line-height:1.6;vertical-align:1px;white-space:nowrap}
+.selo.sim{background:#1f6b3f;color:#fff}.selo.fora{background:#f3d9a4;color:#4a3000}
+#nof{width:min(640px,calc(100vw - 24px))}
+#nof .rola{display:grid;gap:12px;align-content:start}
+#nof p{margin:0;line-height:1.5}
+#nof .nofa{padding:12px 14px;border-radius:12px;background:#f3d9a4;color:#3b2700}
+#nof dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0;font-size:14.5px}
+#nof dt{color:var(--s)}#nof dd{margin:0;overflow-wrap:anywhere}
+#nof h3{margin:6px 0 0;padding:0}
+#nof ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+#nof li{padding:10px 14px;border-radius:12px;background:var(--gm)}
+#nof li.forte{box-shadow:inset 4px 0 0 #e2574c}
+#nof details{margin-top:4px;font-size:13px;color:var(--s)}
+#nof summary{cursor:pointer;padding:4px 0}
+#nof code{display:block;padding:4px 0;font:12.5px/1.45 Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap;user-select:text}
+#nof .pkb{margin:0}

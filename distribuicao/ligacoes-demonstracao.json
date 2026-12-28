@@ -1,0 +1,85 @@
+{
+ "prox": 12,
+ "itens": [
+  {
+   "id": "L1",
+   "a": "Leis de Newton",
+   "b": "Turbofan",
+   "como": "O motor do avião empurra gases para trás e recebe de volta o empurrão para a frente: é a terceira lei de Newton, ação e reação, funcionando.",
+   "quem": "ia",
+   "prova1": "Se um corpo exerce força sobre um segundo corpo, o segundo exerce sobre o primeiro uma força de mesma magnitude e sentido oposto.",
+   "prova2": "Esse fenômeno que produz o empuxo está relacionado à Terceira Lei de Newton, também conhecida como Lei da Ação e Reação.",
+   "dia": "2026-12-25"
+  },
+  {
+   "id": "L2",
+   "a": "Termodinâmica",
+   "b": "Princípio de Bernoulli",
+   "como": "A equação de Bernoulli é a conservação de energia da primeira lei da termodinâmica aplicada a um fluido em movimento.",
+   "quem": "ia",
+   "prova1": "O primeiro princípio da termodinâmica estabelece uma equivalência entre o trabalho e o calor trocados entre um sistema e seu meio exterior no que se refira à variação da energia interna do sistema.",
+   "prova2": "o princípio de Bernoulli é uma consequência direta da primeira lei da termodinâmica",
+   "dia": "2026-12-25"
+  },
+  {
+   "id": "L3",
+   "a": "Energia cinética",
+   "b": "Princípio de Bernoulli",
+   "como": "A energia do movimento, estudada na física básica, é uma das três partes da conta de Bernoulli: onde o fluido ganha velocidade, sobra menos para as outras partes, como a pressão.",
+   "quem": "ia",
+   "prova1": "A energia cinética é igual à metade do produto da massa pelo quadrado da rapidez",
+   "prova2": "Cinética: é a energia devida à velocidade do fluido;",
+   "dia": "2026-12-25"
+  },
+  {
+   "id": "L4",
+   "a": "Vetor (matemática)",
+   "b": "Aerodinâmica",
+   "como": "O voo nivelado é uma soma de vetores: peso, sustentação, arrasto e empuxo têm direção e sentido e, juntos, se equilibram.",
+   "quem": "ia",
+   "prova1": "velocidade e aceleração de um objeto e as forças que agem sobre ele são descritas por vetores",
+   "prova2": "Em um avião em voo nivelado e sem aceleração, quatro forças vetoriais atuam simultaneamente em equilíbrio: peso, sustentação, arrasto e empuxo.",
+   "dia": "2026-12-25"
+  },
+  {
+   "id": "L5",
+   "a": "Leis de Newton",
+   "b": "Mecânica dos fluidos",
+   "como": "A segunda lei de Newton também vale para o ar e a água: aplicada a um fluido sem viscosidade, ela vira as equações de Euler.",
+   "quem": "ia",
+   "prova1": "A equação de momento de Euler expressa a segunda lei adaptada a um fluido sem viscosidade.",
+   "prova2": "Essa aproximação leva às equações de Euler e é usada em muitos problemas da mecânica dos fluidos.",
+   "dia": "2026-12-25"
+  },
+  {
+   "id": "L6",
+   "a": "Derivada",
+   "b": "Leis de Newton",
+   "como": "A força da segunda lei depende da aceleração, e a aceleração é uma derivada: mostra o quanto a velocidade muda a cada instante.",
+   "quem": "ia",
+   "prova1": "Do mesmo modo, a função aceleração é a derivada da função velocidade.",
+   "prova2": "a força resultante é igual ao produto da massa pela derivada temporal da velocidade, isto é, pela aceleração",
+   "dia": "2026-12-25"
+  },
+  {
+   "id": "L7",
+   "a": "Sustentação (aerodinâmica)",
+   "b": "MTOW",
+   "como": "Para sair do chão a sustentação precisa ser maior que o peso do avião, por isso existe um peso máximo de decolagem.",
+   "quem": "ia",
+   "prova1": "Esta, ao ser maior que o peso total da aeronave, lhe permite de(s)colar.",
+   "prova2": "é o peso máximo com o qual uma determinada aeronave pode alçar voo com segurança.",
+   "dia": "2026-12-25"
+  },
+  {
+   "id": "L8",
+   "a": "Asa (aviação)",
+   "b": "Princípio de Bernoulli",
+   "como": "Cuidado, os textos discordam: um usa Bernoulli para explicar o voo, o outro diz que essa comparação entre cima e baixo da asa está errada.",
+   "quem": "ia",
+   "prova1": "Essa diferença de velocidades produz uma diferença de pressões, de acordo com a equação de Bernoulli.",
+   "prova2": "É claro que os aviões voam, mas não pelo princípio de Bernoulli",
+   "dia": "2026-12-25"
+  }
+ ]
+}

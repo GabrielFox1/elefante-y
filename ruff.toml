@@ -1,0 +1,17 @@
+# Regras de estilo do projeto. Uso: ruff format . && ruff check .
+line-length = 100
+target-version = "py314"
+extend-exclude = ["antes", "antigos", "pecas", "copias", "testes-rapidos", "laboratorio", "distribuicao/pacotes", "distribuicao/para-github"]
+
+[format]
+quote-style = "preserve"
+
+[lint]
+isort.known-first-party = ["banco", "codigos", "fichas", "pdfs", "apertado", "painel"]
+select = ["E", "F", "W", "B", "I", "UP", "SIM", "RET", "PIE", "C4"]
+ignore = [
+    "E501",  # textos longos em portugues ficam numa linha so
+    "C408",  # dict(a=1) e o jeito usado no projeto inteiro
+    "SIM300",  # nao mexer na ordem das comparacoes do compactador
+    "SIM905",  # "a b c".split() e mais facil de ler que uma palavra por linha
+]
