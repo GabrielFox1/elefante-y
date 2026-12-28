@@ -75,6 +75,14 @@ Hoje funciona só no **Windows**. Queremos levar para Linux e Mac, ainda sem dat
 ### Baixe do lugar certo
 As versões do autor ficam só na página de [versões deste repositório](https://github.com/GabrielFox1/elefante-y/releases). Cópias mudadas por outras pessoas são permitidas pela licença, mas não foram conferidas aqui.
 
+### Seu antivírus reclamou?
+
+Passei o instalador da 1.2 no VirusTotal, que testa com vários antivírus de uma vez. **Dos 67, 62 não acharam nada**, entre eles Microsoft, Kaspersky, BitDefender, ESET, Avast, AVG e Avira. **Cinco acusaram:** Malwarebytes, Arctic Wolf, Bkav Pro, SecureAge e Trapmine. [Veja o resultado](https://www.virustotal.com/gui/file/9b7c582b42c093de57728b7ad8472330a2cfb33e0a6bf185399225ef1afa4e5e).
+
+Acredito que seja alarme falso: pelo menos dois dizem que o aviso veio de aprendizado de máquina, que julga pela aparência do arquivo. O instalador é novo, ainda não tem assinatura paga e leva o programa inteiro dentro.
+
+Você não precisa acreditar só em mim: **o código é aberto**. Pode ler tudo aqui e conferir o SHA-256 do arquivo com o da página da versão. Se ficar em dúvida, não instale e me conte em [Issues](https://github.com/GabrielFox1/elefante-y/issues).
+
 ## Apoie
 O programa é grátis e vai continuar grátis. **O canal de doação ainda está sendo preparado** e vai aparecer aqui. Por enquanto, o melhor apoio é usar, contar o que achou e mostrar para alguém.
 
