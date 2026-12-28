@@ -84,7 +84,11 @@ Acredito que seja alarme falso: pelo menos dois dizem que o aviso veio de aprend
 Você não precisa acreditar só em mim: **o código é aberto**. Pode ler tudo aqui e conferir o SHA-256 do arquivo com o da página da versão. Se ficar em dúvida, não instale e me conte em [Issues](https://github.com/GabrielFox1/elefante-y/issues).
 
 ## Apoie
-O programa é grátis e vai continuar grátis. **O canal de doação ainda está sendo preparado** e vai aparecer aqui. Por enquanto, o melhor apoio é usar, contar o que achou e mostrar para alguém.
+O programa é grátis e vai continuar grátis. Se ele ajudou você e der para apoiar, qualquer valor ajuda a melhorar:
+
+- **[GitHub Sponsors](https://github.com/sponsors/GabrielFox1)**: cartão, do mundo todo, a partir de 1 dólar por mês ou 5 dólares uma vez só.
+
+Não dá agora? Usar, contar o que achou e mostrar para alguém também é apoio.
 
 ## Usar com outra IA
 Claude Code, Codex, Gemini CLI e parecidas podem usar o Elefante Y como memória, sem abrir a tela. O texto pronto para colar está em [como-usar](como-usar/3-IA-sem-o-painel.md) e no próprio programa, em **Como usar e atualizar**.
